@@ -1,0 +1,36 @@
+{
+  "status": "PASS_BOUNDED_FINITE_CHECKS",
+  "lean_kernel_replay": "NOT_RUN",
+  "finite_factorization_cases": 11148,
+  "domain_sizes": {
+    "X": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "Y": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "Z": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "image_decoders_unique_when_sufficient": true,
+  "total_factorization_exact_condition": true,
+  "empty_codomain_counterexamples_to_unqualified_total_theorem": 3,
+  "valve_configurations": 64,
+  "augmented_states": 192,
+  "ordered_breath_mode_collisions": 384,
+  "valve_bijection_both_directions": true,
+  "augmented_bijection_both_directions": true,
+  "tetrahedral_geometry": "UNRESOLVED",
+  "millennium_prize_solution": "NOT_CLAIMED"
+}
